@@ -1,4 +1,7 @@
 class HelloWorld{
 	public static void (String[] args);
-	System.out.println("Hello World");
+	System.out.println("Hello World");   
+	System.out.println("Hello World 2");
+
+	
 }
